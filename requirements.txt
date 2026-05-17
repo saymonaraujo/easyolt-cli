@@ -1,0 +1,5 @@
+typer
+rich
+paramiko
+requests
+jinja2
